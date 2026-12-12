@@ -1,0 +1,52 @@
+DroidRig third-party notices
+
+Google Antigravity CLI 1.5.30, Linux ARM64 musl
+Google LLC. The bundled executable is subject to Google's terms.
+https://antigravity.google/terms/
+https://antigravity.google/docs/cli/acp/
+
+Android runtime compatibility components (separate executables and libraries)
+PRoot 5.1.107.105, GPL-2.0, https://github.com/termux/proot/tree/v5.1.107.105
+libtalloc 2.5.0, https://www.samba.org/ftp/talloc/talloc-2.5.0.tar.gz
+libandroid-shmem 0.7, https://github.com/termux/libandroid-shmem
+Android builds and source recipes: https://github.com/termux/termux-packages/tree/master/packages
+These components are distributed under their own licenses.
+
+App Studio compiler symbols
+
+Android API declarations come from the Android Open Source Project, via
+org.robolectric:android-all:15-robolectric-12714715 (Apache License 2.0).
+https://central.sonatype.com/artifact/org.robolectric/android-all/15-robolectric-12714715
+https://android.googlesource.com/platform/frameworks/base/
+
+Java API declarations are drawn from the build JDK's Java 8 symbol table.
+OpenJDK is distributed under GPL version 2 with the Classpath Exception.
+https://openjdk.org/legal/gplv2+ce.html
+https://github.com/openjdk/jdk21u
+
+DroidRig generates new, filtered compiler symbol records from these declarations.
+Method implementations, private members and debugging information are omitted.
+The compiler uses these symbols for type checking only.
+
+Eclipse Compiler for Java 4.6.1
+Copyright Eclipse Foundation contributors. Eclipse Public License 1.0.
+The corresponding source is available at
+https://repo.maven.apache.org/maven2/org/eclipse/jdt/core/compiler/ecj/4.6.1/ecj-4.6.1-sources.jar
+
+Additional Apache License 2.0 components
+
+AndroidX, Jetpack Compose, Dalvik dx and apksig (Android Open Source Project)
+https://android.googlesource.com/
+Kotlin, kotlinx.coroutines, kotlinx.serialization and Ktor (JetBrains)
+https://github.com/JetBrains/kotlin
+https://github.com/Kotlin
+https://github.com/ktorio/ktor
+OkHttp and Okio (Square)
+https://github.com/square
+Dagger and Hilt (Google)
+https://github.com/google/dagger
+libsu (John Wu)
+https://github.com/topjohnwu/libsu
+
+See the accompanying license files for Apache 2.0, Eclipse Public License 1.0,
+Whisper and Lobe Icons.

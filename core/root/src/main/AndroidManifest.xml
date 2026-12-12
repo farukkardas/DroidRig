@@ -1,0 +1,2 @@
+<!-- RootIpcService is instantiated by libsu via RootService.bind. -->
+<manifest />

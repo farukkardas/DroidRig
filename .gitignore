@@ -1,0 +1,80 @@
+# Local documentation and assistant workspaces
+/docs/
+AGENTS.md
+.agents/
+.codex/
+.claude/
+.gemini/
+.cursor/
+.vscode/
+
+# Gradle & Build outputs
+.gradle/
+.kotlin/
+build/
+*/build/
+*/*/build/
+captures/
+.cxx/
+.externalNativeBuild/
+
+# Local config & Secrets
+local.properties
+*.jks
+*.keystore
+*.p12
+*.pem
+.env
+.env.*
+secrets.properties
+key.properties
+keystore.properties
+signing.properties
+*.key
+*.pfx
+*.jceks
+*.pk8
+google-services.json
+client_secret*.json
+service-account*.json
+*.local.properties
+/.private/
+
+# Android Studio / IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+.navigation/
+
+# Kotlin / Java
+*.class
+*.log
+hs_err_pid*
+replay_pid*
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+
+# Temporary & debug artifacts
+*.tmp
+*.bak
+*.apk
+*.aab
+*.ap_
+*.hprof
+*.trace
+*.db
+*.db-shm
+*.db-wal
+*.sqlite*
+*.gguf
+ggml-*.bin
+/release/
+/app/release/
